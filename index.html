@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>🎮 Gaming Hub</h2>
+
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+    <ul id="navLinks">
+        <li><a href="#">Home</a></li>
+        <li><a href="#games">Games</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+
+<section class="hero">
+    <h1 id="title">Enter the Game World</h1>
+
+    <button id="startBtn" type="button" onclick="startGame()">
+        Start Game
+    </button>
+</section>
+
+
+<section class="image-section">
+    <img 
+        id="mainImage"
+        src="gaming.jpg"
+        alt="Gaming setup"
+        onmouseover="changeImage()"
+        onmouseout="resetImage()">
+</section>
+
+
+<section class="input-section">
+    <h3>Enter your gamer name:</h3>
+
+    <input type="text" id="playerName" onchange="showName()">
+
+    <p id="output"></p>
+</section>
+
+
+<section id="games" class="games">
+    <h2>Popular Games</h2>
+
+    <div class="game-container">
+        <div class="game-card">
+            <h3>Action Game</h3>
+            <p>Fast-paced battles and adventures.</p>
+        </div>
+
+        <div class="game-card">
+            <h3>Racing Game</h3>
+            <p>Speed through exciting tracks.</p>
+        </div>
+
+        <div class="game-card">
+            <h3>Strategy Game</h3>
+            <p>Plan, think, and conquer.</p>
+        </div>
+    </div>
+</section>
+
+
+<section id="features" class="features">
+    <h2>Why Choose Gaming Hub?</h2>
+
+    <ul>
+        <li>🎮 Wide variety of games</li>
+        <li>⚡ Fast and smooth experience</li>
+        <li>🌍 Play with players worldwide</li>
+    </ul>
+</section>
+
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: gaminghub@gmail.com</p>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
